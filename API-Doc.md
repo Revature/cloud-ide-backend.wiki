@@ -1,3 +1,4 @@
+```
 openapi: 3.0.4
 info:
   title: Reddit CDE API
@@ -199,3 +200,4 @@ components:
             
 security:
   - revature_sso:
+```
