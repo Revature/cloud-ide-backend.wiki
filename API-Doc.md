@@ -52,6 +52,7 @@ paths:
           description: Invalid Login
       security: 
         - revature_sso:
+  /env/{envId}:
     put:
       tags:
         - apprequest
@@ -59,6 +60,12 @@ paths:
       description:  Send a heartbeat or state change request to an environment
       operationId: theiaStateChange
       parameters:
+        - in: path
+          name: envId
+          schema:
+            type: string
+            format: 45a1b749-f6aa-4f14-bc16-35c30e9d551c
+          required: true
       requestBody:
         content:
           application/json:
@@ -67,37 +74,46 @@ paths:
       responses:
         '200':
           description: Ok!
-
+    delete:
+      tags:
+        - apprequest
+      summary: Theia state change
+      description:  Send a heartbeat or state change request to an environment
+      operationId: appterminate
+      parameters:
+      responses:
+        '200':
+          description: Ok!
   /user:
     get:
       tags:
         - user
-      summary: Request a new environment
-      description:  Request a new environment
+      summary: Access a user resource
+      description:  Access a user resource
       operationId: getuser
       parameters:
       responses:
     post:
       tags:
         - user
-      summary: Request a new environment
-      description:  Request a new environment
+      summary: Access a user resource
+      description:  Access a user resource
       operationId: postuser
       parameters:
       responses:
     put:
       tags:
         - user
-      summary: Request a new environment
-      description:  Request a new environment
+      summary: Access a user resource
+      description:  Access a user resource
       operationId: putuser
       parameters:
       responses:
     delete:
       tags:
         - user
-      summary: Request a new environment
-      description:  Request a new environment
+      summary: Access a user resource
+      description:  Access a user resource
       operationId: deleteuser
       parameters:
       responses:
