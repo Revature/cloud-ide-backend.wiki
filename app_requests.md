@@ -2,21 +2,21 @@ POST app_requests request body env_data object:
 
 ```JSON
 {
-  "image_id": 1,
-  "user_email": "example@email.com",
-  "session_time": 180,
-  "runner_type": "temporary"
-  "env_data": {
-    "script_vars": {
-        "git_url": "https://github.com/peplabs/helloworld"
-        "git_repo_name": "helloworld"
-    },
-    "env_vars": {
-      "git_token": "5698255e0df554c62b32ef7b3abee782d19403c0",
-      "key1": "value1",
-      "key2": "value2"
+    "image_id": 1,
+    "user_email": "example@email.com",
+    "session_time": 180,
+    "runner_type": "temporary",
+    "env_data": {
+        "script_vars": {
+            "git_url": "https://github.com/peplabs/helloworld",
+            "git_repo_name": "helloworld"
+        },
+        "env_vars": {
+            "git_token": "5698255e0df554c62b32ef7b3abee782d19403c0",
+            "key1": "value1",
+            "key2": "value2"
+        }
     }
-  }
 }
 
 ```
